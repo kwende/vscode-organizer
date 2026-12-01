@@ -1,0 +1,26 @@
+{
+  "name": "codex-deeplinks",
+  "displayName": "Codex Deep Links",
+  "description": "Makes raw codex://threads/... links clickable in VS Code editors.",
+  "version": "0.0.1",
+  "publisher": "brush",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "files": [
+    "extension.js",
+    "linkMatcher.js",
+    "README.md"
+  ]
+}
+

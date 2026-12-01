@@ -1,0 +1,12 @@
+[ ] DELIVERABLE: Prepare release
+    [x] TASK @(2026-07-29 09:00:00): Review the final changes
+        [x] AWAIT @(2026-07-29 09:15:00): automated review is running
+        - DONE @(2026-07-29 09:30:00): review returned
+        - DONE @(2026-07-29 09:45:00): review concerns resolved
+
+[A] TASK @(2026-07-29 10:00:00): Ask for deployment approval
+    [ ] AWAIT @(2026-07-29 10:05:00): approval is pending
+
+[x] TASK @(2026-07-29 10:10:00): This unrelated task does not resolve approval
+    - DONE @(2026-07-29 10:20:00): local preparation finished
+

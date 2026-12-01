@@ -1,0 +1,43 @@
+{
+  "name": "progress-await-highlighter",
+  "displayName": "Progress Note Highlighter",
+  "description": "Applies DONE to open AWAIT or TASK entries and highlights unresolved waits and current focus.",
+  "version": "0.0.7",
+  "publisher": "brush",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "files": [
+    "extension.js",
+    "statusParser.js",
+    "README.md"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Progress Note Highlighter",
+      "properties": {
+        "progressAwaitHighlighter.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Apply DONE to open AWAIT or TASK entries and highlight unresolved waits and [*] current focus."
+        },
+        "progressAwaitHighlighter.currentFocusPulse": {
+          "type": "boolean",
+          "default": true,
+          "description": "Slowly pulse the blue [*] current-focus highlight."
+        }
+      }
+    }
+  }
+}
+

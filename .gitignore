@@ -1,0 +1,4 @@
+.artifacts/
+*.vsix
+node_modules/
+
